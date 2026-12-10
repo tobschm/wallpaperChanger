@@ -1,0 +1,8 @@
+# Build-Ausgabe
+/target/
+
+# Logs (enthalten lokale Pfade und Dateinamen)
+*.log
+
+# Persoenliche Claude-Code-Einstellungen
+.claude/settings.local.json
