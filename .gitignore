@@ -1,0 +1,13 @@
+# Kompilate
+*.class
+out/
+
+# Logs (enthalten lokale Pfade und Dateinamen)
+*.log
+
+# JVM-Absturzberichte
+hs_err_pid*
+replay_pid*
+
+# Persoenliche Claude-Code-Einstellungen
+.claude/settings.local.json
